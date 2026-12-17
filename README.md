@@ -70,6 +70,12 @@ This repository will progressively include:
 - Methodological documentation
 - Example datasets where permitted
 
+## Example Scientific Visualisation
+
+The following figure illustrates the comparison of NDVI, NDMI and NBR across different vegetation conditions using synthetic demonstration data.
+
+![Vegetation Indices Comparison](figures/vegetation_indices_comparison.png)
+
 ## Author
 
 Sarah El Azizi
