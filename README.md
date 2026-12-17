@@ -75,6 +75,32 @@ This repository will progressively include:
 The following figure illustrates the comparison of NDVI, NDMI and NBR across different vegetation conditions using synthetic demonstration data.
 
 ![Vegetation Indices Comparison](figures/vegetation_indices_comparison.png)
+## Raster Analysis and Visualisation
+
+This notebook demonstrates a Python workflow for generating, analysing and visualising spatial raster datasets commonly used in Earth observation.
+
+**Variables demonstrated:**
+- NDVI – vegetation greenness
+- NDMI – vegetation moisture
+- dNBR – burn-related spectral change
+
+**Methods and tools:**
+- NumPy and Pandas for numerical analysis
+- Matplotlib for raster visualisation
+- Descriptive statistics and distribution analysis
+- High-resolution scientific figure export
+
+### Example raster visualisation
+
+![Synthetic raster maps](figures/synthetic_raster_maps.png)
+
+### Statistical distributions
+
+![Synthetic index distributions](figures/synthetic_index_distributions.png)
+
+**Data note:** All raster datasets in this demonstration are synthetic. They do not represent actual satellite observations or unpublished wildfire research results.
+
+**Notebook:** [02 – Raster Analysis and Visualisation](notebooks/02_raster_analysis_and_visualisation.ipynb)
 
 ## Author
 
