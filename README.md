@@ -101,6 +101,25 @@ This notebook demonstrates a Python workflow for generating, analysing and visua
 **Data note:** All raster datasets in this demonstration are synthetic. They do not represent actual satellite observations or unpublished wildfire research results.
 
 **Notebook:** [02 – Raster Analysis and Visualisation](notebooks/02_raster_analysis_and_visualisation.ipynb)
+## Geospatial Raster Processing with Python
+
+This workflow demonstrates the creation, inspection and analysis of multiband GeoTIFF datasets.
+
+**Processing capabilities:**
+- Creation of georeferenced raster datasets.
+- Assignment of coordinate reference systems (CRS).
+- Raster resolution and spatial metadata inspection.
+- Individual band extraction.
+- Raster descriptive statistics.
+- Export of statistical results to CSV.
+
+**Libraries:** Rasterio, NumPy, Pandas and Matplotlib.
+
+**Demonstration dataset:** A synthetic three-band GeoTIFF containing NDVI, NDMI and dNBR layers.
+
+**Notebook:** [Raster Analysis and Visualisation](notebooks/02_raster_analysis_and_visualisation.ipynb)
+
+**Data note:** The GeoTIFF is synthetic and uses illustrative spatial coordinates. It does not contain actual study-area data.
 
 ## Author
 
